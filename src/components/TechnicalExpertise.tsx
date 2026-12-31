@@ -9,10 +9,11 @@ const expertiseCategories = [
     title: "Machine Learning & AI",
     subtitle: "Advanced expertise in building intelligent systems",
     skills: [
-      { name: "Generative AI & RAG", level: "Expert", description: "Vector search, document chunking, and prompt orchestration. Evolved a LLaMA-based chatbot proof of concept into a production RAG solution for ISTAT, deployed with FastAPI, Docker, and React." },
+      { name: "Generative AI & RAG", level: "Expert", description: "Vector search, document chunking, and prompt orchestration. Evolved a LLaMA-based chatbot proof of concept into a production RAG solution for ISTAT, deployed with FastAPI, Docker, and React. Independently built a five-level RAG and agentic pipeline over real SEC filings, with vector search, reranking, and hand-graded evaluation." },
       { name: "Classical ML", level: "Expert", description: "Scikit-learn, PySpark MLlib, and LightGBM. Classification, regression, feature engineering, cross-validation, and hyperparameter tuning." },
       { name: "Explainable AI", level: "Advanced", description: "SHAP for global and local interpretability, plus fairness analysis by gender and age." },
-      { name: "MLOps & Deployment", level: "Expert", description: "Verifying and debugging production ML pipelines, Git-based CI/CD, and Docker containerization." }
+      { name: "MLOps & Deployment", level: "Expert", description: "Verifying and debugging production ML pipelines, Git-based CI/CD, and Docker containerization." },
+      { name: "Agentic Systems & Tool-Calling", level: "Advanced", description: "Multi-step tool-calling agents with routing, a guarded SQL fallback, and a verifier agent that checks reasoning before an answer is returned." }
     ]
   },
   {
@@ -22,7 +23,9 @@ const expertiseCategories = [
       { name: "Big Data & Distributed Processing", level: "Advanced", description: "PySpark, Databricks, and Apache Airflow. Parallelized an ESG data pipeline using multiprocessing and concurrent.futures." },
       { name: "Cloud Platforms", level: "Advanced", description: "AWS RDS, Azure Data Factory, and Azure SQL Database." },
       { name: "Database Systems", level: "Advanced", description: "PostgreSQL, MySQL, SQL Server, and Azure SQL Database." },
-      { name: "Data Pipelines", level: "Expert", description: "ETL/ELT, REST API integration, incremental processing, and data validation." }
+      { name: "Data Pipelines", level: "Expert", description: "ETL/ELT, REST API integration, incremental processing, and data validation." },
+      { name: "Vector Databases & Semantic Search", level: "Advanced", description: "Qdrant, embedding models (BAAI/bge), and cross-encoder reranking for retrieval over large, structured document corpora." },
+      { name: "Structured Data Pipelines", level: "Advanced", description: "Parsing SEC XBRL data into SQLite, with tested query templates and a guarded, model-written SQL fallback." }
     ]
   },
   {
@@ -42,7 +45,8 @@ const expertiseCategories = [
       { name: "Python Ecosystem", level: "Expert", description: "Pandas, NumPy, Scikit-learn, multiprocessing, and concurrent.futures." },
       { name: "Web Technologies", level: "Advanced", description: "React, FastAPI, and REST APIs for LLM and RAG application deployment." },
       { name: "DevOps & Version Control", level: "Advanced", description: "Git, Docker, and CI/CD across development, staging, and production environments." },
-      { name: "Workflow Automation", level: "Advanced", description: "Apache Airflow and dbt for modular, version-controlled transformation models." }
+      { name: "Workflow Automation", level: "Advanced", description: "Apache Airflow and dbt for modular, version-controlled transformation models." },
+      { name: "Local LLM Deployment & Serving", level: "Advanced", description: "Ollama, Docker, and Streamlit for running and serving open-source language models end to end." }
     ]
   },
   {
@@ -62,7 +66,8 @@ const expertiseCategories = [
       { name: "Financial Risk & Credit Scoring", level: "Expert", description: "SME credit risk, industry benchmarking, and ESG metrics for an on-premise AI platform." },
       { name: "Public Sector & National Statistics", level: "Advanced", description: "Survey and administrative data pipelines and RAG solutions for a national statistics institute." },
       { name: "Mobility & Fleet Analytics", level: "Advanced", description: "Fleet, operational, and pricing analytics for a shared mobility company." },
-      { name: "ESG & Sustainability Analytics", level: "Advanced", description: "Parallelized ESG data processing across thousands of Italian companies." }
+      { name: "ESG & Sustainability Analytics", level: "Advanced", description: "Parallelized ESG data processing across thousands of Italian companies." },
+      { name: "Financial Statement Analysis", level: "Advanced", description: "SEC 10-K/10-Q filings across banking, industrials, and REIT structures, with cited, hand-evaluated question answering." }
     ]
   }
 ];

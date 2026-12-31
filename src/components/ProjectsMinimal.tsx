@@ -10,12 +10,20 @@ import projectHealth from "@/assets/project-health.jpg";
 
 const projects = [
   {
+    title: "Financial Intelligence Agent",
+    subtitle: "RAG + Agentic AI Portfolio Project",
+    description: "A five-level RAG and agentic pipeline answering cited questions over real SEC filings, hand-evaluated and benchmarked across local and hosted language models",
+    image: null,
+    github: "https://github.com/KavyaPabba/project-financial-agent",
+    number: "01"
+  },
+  {
     title: "Vodafone & SUEZ Strategic Partnership Analysis",
     subtitle: "JOIN GROUP",
     description: "Predictive modeling and Monte Carlo simulations for strategic partnership evaluation",
     image: projectVodafone,
     github: "https://github.com/KavyaPabba/Vodafone-Suez-partnership-using-predictive-modeling-and-Monte-Carlo-simulations.git",
-    number: "01"
+    number: "02"
   },
   {
     title: "Home Credit Default Risk",
@@ -23,7 +31,7 @@ const projects = [
     description: "Machine learning models for credit risk assessment and default prediction",
     image: projectCredit,
     github: "https://github.com/KavyaPabba/Home-credit-default-risk",
-    number: "02"
+    number: "03"
   },
   {
     title: "Health Care - Heart Attack Prediction",
@@ -31,7 +39,7 @@ const projects = [
     description: "Predictive analytics for cardiovascular risk assessment using clinical data",
     image: projectHealth,
     github: "https://github.com/KavyaPabba/Heart-attack-prediction.git",
-    number: "03"
+    number: "04"
   }
 ];
 
@@ -75,11 +83,17 @@ const ProjectsMinimal = () => {
                 whileHover={{ scale: 1.02 }}
                 transition={{ duration: 0.3 }}
               >
-                <img 
-                  src={project.image}
-                  alt={project.title}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                />
+                {project.image ? (
+                  <img 
+                    src={project.image}
+                    alt={project.title}
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  />
+                ) : (
+                  <div className="w-full h-full flex items-center justify-center bg-card/40 border border-border/50">
+                    <Github className="w-12 h-12 text-muted-foreground/30" />
+                  </div>
+                )}
                 <div className="absolute inset-0 bg-background/90 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-6">
                   <a 
                     href={project.github}
